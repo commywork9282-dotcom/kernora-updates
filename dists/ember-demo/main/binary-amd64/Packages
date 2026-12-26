@@ -1,0 +1,439 @@
+Package: kengine
+Version: 0.1.6
+Architecture: amd64
+Maintainer: Kernora Developers <developers@kernora.invalid>
+Installed-Size: 7344
+Depends: libc6 (>= 2.38), libcanberra0 (>= 0.2), libdrm2 (>= 2.4.116), libegl1, libgbm1 (>= 21.3.0~rc1), libgcc-s1 (>= 3.4), libgles2, libinput10 (>= 1.27.1), libkdecorations3-6 (>= 4:6.3), libkdecorations3private2 (>= 4:6.3.2), libkf6colorscheme6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6globalaccel6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.8.0), libkf6notifications6 (>= 6.0.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkglobalacceld0 (>= 6.0.5), libkscreenlocker6 (>= 6.1.3), liblayershellqtinterface6 (>= 6.1.0), libpcre2-8-0 (>= 10.32), libpipewire-0.3-0t64 (>= 0.3.6), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.6.1), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 14), libsystemd0 (>= 240), libudev1 (>= 183), libwayland-server0 (>= 1.23.0), libxcb-composite0, libxcb-randr0 (>= 1.3), libxcb-render0, libxcb-xfixes0, libxcb1 (>= 1.6), libxkbcommon0 (>= 1.0.0), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), qt6-waylandclient-private-abi (= 6.8.2), kwin-decoration-kernora, layer-shell-qt, pkexec, plasma-workspace, pnp.ids, polkitd, qt6-wayland, systemd, xkb-data
+Filename: pool-demo/main/k/kengine/kengine_0.1.6_amd64.deb
+Size: 1928564
+MD5sum: 2c6c074de901cd667fdea14689e22f59
+SHA1: f2c83ceda7d66a5ece1a6da77397fd5d512b9c65
+SHA256: 642bbe07131972ec30bec236bf1bd1c256133981c559d3e1da7fd3dcb059f837
+Section: x11
+Priority: optional
+Description: Kernora display engine (experimental)
+ KEngine is the experimental compositor of Kernora OS. It speaks the Kernora
+ Display Protocol (KDP); Wayland applications run through KDP Bridge.
+ .
+ It stays off until it is turned on in Settings. Ctrl+Alt+Shift+F12 turns it
+ off again, saves its logs and restarts the computer with KWin and Wayland.
+
+Package: kernora-apps
+Version: 1.1.114
+Architecture: amd64
+Maintainer: Kernora Developers <developers@kernora.invalid>
+Installed-Size: 7369
+Depends: kio6, libappstreamqt3 (>= 1.0.5), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libflatpak0 (>= 1.10), libglib2.0-0t64 (>= 2.32.0), libkf6archive6 (>= 6.0.0), libkf6configcore6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6dbusaddons6 (>= 6.0.0), libkf6i18n6 (>= 6.0.0), libkf6i18nqml6 (>= 6.8.0), libkf6jobwidgets6 (>= 6.0.0), libkf6kiocore6 (>= 6.0.0), libkf6kiofilewidgets6 (>= 6.0.0), libkf6kiogui6 (>= 6.0.0), libkf6kiowidgets6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6screen8 (>= 4:6.1.0), libkf6service-bin, libkf6service6 (>= 6.0.0), libkf6windowsystem6 (>= 6.0.0), libkscreen-bin, libpackagekitqt6-1 (>= 1.1.1), libplasma6 (>= 6.1.0), libplasmaquick6 (>= 6.1.0), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.7.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libqt6quickwidgets6 (>= 6.6.0), libqt6svg6 (>= 6.6.0), libqt6waylandclient6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libqtermwidget6-2 (>= 2.1.0), libstdc++6 (>= 11), libwayland-client0 (>= 1.20.0), accountsservice, fonts-dejavu-mono, nftables, appstream, flatpak, kde-cli-tools, kernora-archive (>= 1.3), kernora-base (>= 1.6), kernora-desktop (>= 1.4.96), kernora-quickshare (>= 1.0.1), ksystemstats, libarchive-tools, libksysguard-bin, packagekit, pkexec, qt6-image-formats-plugins, qt6-svg-plugins, plasma-nm, plasma-pa, plasma-workspace, powerdevil, qml6-module-org-kde-bluezqt, qml6-module-org-kde-kirigami, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-ksysguard, qml6-module-org-kde-layershell, qml6-module-org-kde-notifications, qml6-module-org-kde-quickcharts, qml6-module-org-kde-syntaxhighlighting, qml6-module-qt-labs-folderlistmodel, qml6-module-qtmultimedia, qml6-module-qtquick-controls, qml6-module-qtquick-dialogs, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, tesseract-ocr, tesseract-ocr-rus, xdg-desktop-portal, xdg-desktop-portal-kde
+Filename: pool-demo/main/k/kernora-apps/kernora-apps_1.1.114_amd64.deb
+Size: 2512044
+MD5sum: 2f3fafe081500304f662ef9015a7a885
+SHA1: bda5deeb26f008ad8084e01f40be13adba351849
+SHA256: ff9bb56124239bac67bc9fd0a6c6cbc38bfb8c571de767459e0f9bb91714fb38
+Section: kde
+Priority: optional
+Description: Kernora OS applications
+ The everyday applications of Kernora OS, drawn in its Material 3 design:
+ .
+  * Settings: network, Bluetooth, display, sound, notifications, wallpaper
+    and style, apps, power, input devices, accessibility, privacy, the
+    account, date and language, updates and information about the system;
+  * Store: find, install, remove and update Flathub and Debian apps;
+  * Files, Text Editor, Photos, Media Player, Calculator and Screenshot;
+  * Task Manager: running apps, background processes and live usage of
+    the processor, memory, graphics card, disk and network;
+  * Android App Installer: installs Android apps from APK files;
+  * Welcome, the first-run introduction;
+  * the file chooser: every program's open and save dialogs, served to
+    the session through the desktop portal.
+  * update notifications: a message when updates are ready to install and
+    when installed ones need a restart.
+ .
+ It also carries org.kernora.system, the Qt Quick module through which the
+ applications read and change the system, and org.kernora.shell, which the
+ desktop uses to open a widget's settings without leaving edit mode.
+
+Package: kernora-calamares
+Source: kernora-desktop
+Version: 1.4.103
+Architecture: all
+Maintainer: Kernora Developers <developers@kernora.invalid>
+Installed-Size: 676
+Depends: calamares (>= 3.3.14-1kernora3), kernora-desktop (= 1.4.103), pkexec, polkitd
+Filename: pool-demo/main/k/kernora-desktop/kernora-calamares_1.4.103_all.deb
+Size: 294484
+MD5sum: c80fa8d666ec7720401d9ef165729068
+SHA1: 2a8bbbc8bcc90b8faac6a6a9ecf08a6487d28e31
+SHA256: 4d60c1954952581288074d86b25e175cd111c08a82e32a72da9d5b4d4024daca
+Section: x11
+Priority: optional
+Description: Kernora OS installer configuration
+ This package configures Calamares to install Kernora OS from the live image
+ onto a disk: the module sequence, the target clean-up of live-only settings
+ and the Kernora installer branding.
+ .
+ The installer removes this package while installing, which leaves Calamares
+ without a configuration on the installed system.
+
+Package: kernora-desktop
+Version: 1.4.103
+Architecture: all
+Maintainer: Kernora Developers <developers@kernora.invalid>
+Installed-Size: 80545
+Depends: dconf-gsettings-backend | gsettings-backend, init-system-helpers (>= 1.52), breeze-gtk-theme, fonts-roboto-unhinted, kwin-common, libcap2-bin, locales, python3, plasma-desktop, plasma-workspace, procps, qml6-module-org-kde-desktop, qml6-module-org-kde-kirigami, qml6-module-org-kde-layershell, qml6-module-org-kde-ksysguard, ksystemstats, qml6-module-qtquick-effects, qml6-module-qt-labs-folderlistmodel, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-org-kde-notifications, qml6-module-qtquick-templates, qt-style-kvantum, kernora-wallpapers (>= 1.0), fonts-google-sans (>= 1.0), kwin-effect-rounded-corners (>= 0.11.0+kernora1), kwin-effect-kernora-launch (>= 1.0.4), kwin-decoration-kernora (>= 1.0.1)
+Recommends: kengine (>= 0.1.0), plymouth, plymouth-label
+Breaks: kernora-apps (<< 1.1.114)
+Filename: pool-demo/main/k/kernora-desktop/kernora-desktop_1.4.103_all.deb
+Size: 6497200
+MD5sum: 4f3f2230c1cd70f9d47ba2abd1f8b217
+SHA1: 6ec5099827c69a1d16af689e7f9e8b441ae1e5e2
+SHA256: 6d82a50839aa52446cb29f14480a89c2344f6f810b5b1e1391e9fb31cca2dc7e
+Section: x11
+Priority: optional
+Description: Kernora OS desktop appearance and shell
+ This package carries the Kernora OS desktop: a complete Material 3 design
+ for Plasma, generated from one seed colour.
+ .
+  * the Kernora Dark and Light colour schemes and the Kernora Plasma theme,
+    drawn from the same Material 3 palette;
+  * the Kernora icon theme, drawn from Material Symbols Rounded;
+  * Kernora Launcher, an application menu with search, and Kernora Quick
+    Settings, the status area and the shade pulled up from the panel;
+  * Kernora Shapes, a live wallpaper of Material 3 Expressive shapes;
+  * the Kernora Kvantum theme, which gives every Qt widget -- menus,
+    buttons, fields, lists -- the same Material shapes and palette;
+  * a Qt Quick Controls style for System Settings and other QML applications,
+    and the Kernora window decoration;
+  * the splash and the look-and-feel package that lays out the floating
+    panel and selects all of the above.
+ .
+ It sets that look-and-feel as the system-wide default, so a freshly
+ created account starts with the Kernora desktop instead of the Plasma one.
+
+Package: libkirigami-data
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: all
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 307
+Filename: pool-demo/main/k/kf6-kirigami/libkirigami-data_6.13.0-2+kernora1_all.deb
+Size: 35804
+MD5sum: bbd1c386b415bc5542251fdca0f96589
+SHA1: c5b625eaae3965ff662e0b378d923cbd61aedde6
+SHA256: ecdf3bf6efc6dcfd1d2674cff17807c826f4cba3d69d0de225a5a9fcf489432c
+Section: libs
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the data files.
+
+Package: libkirigami-dev
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 168
+Depends: libkirigami6 (= 6.13.0-2+kernora1), libkirigamidelegates6 (= 6.13.0-2+kernora1), libkirigamiplatform6 (= 6.13.0-2+kernora1), qml6-module-org-kde-kirigami (= 6.13.0-2+kernora1), qt6-base-dev (>= 6.6.0~), qt6-declarative-dev (>= 6.6.0~)
+Recommends: libkirigami-doc (>= 6.13.0-2+kernora1)
+Filename: pool-demo/main/k/kf6-kirigami/libkirigami-dev_6.13.0-2+kernora1_amd64.deb
+Size: 69724
+MD5sum: 687a0a48773b6a37cbb4d63952be2317
+SHA1: 108cc76c4782e4f520f1eaa7334af56723317cbe
+SHA256: 9329650657a193fd355b954bb36bffd646f179a7e0dbe6f1ddebfafb0761ee68
+Section: libdevel
+Priority: optional
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use (development)
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the development files.
+
+Package: libkirigami-doc
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: all
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 302
+Filename: pool-demo/main/k/kf6-kirigami/libkirigami-doc_6.13.0-2+kernora1_all.deb
+Size: 173488
+MD5sum: 95ea26b544a4ba3dd70067ff84939d2d
+SHA1: c31c4909cd6aa6bc25f4fdebd5806cc73e881b85
+SHA256: 0ebb17da8ced5ec00f63252ac257c68bcd9327110c79b7e93288c4742e9086ce
+Section: doc
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use (documentation)
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the qch documentation files.
+
+Package: libkirigami6
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 563
+Depends: libkirigami-data (= 6.13.0-2+kernora1), libc6 (>= 2.32), libgomp1 (>= 4.9), libkirigamiplatform6 (>= 6.3.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.6.0~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool-demo/main/k/kf6-kirigami/libkirigami6_6.13.0-2+kernora1_amd64.deb
+Size: 201060
+MD5sum: 797330424c721c0e4ec5f6b3b3fc11d2
+SHA1: 87ebe2e50336fdc9dbe2f6c8e92fbaced41bb1dc
+SHA256: 0f2df6025d51f466b7b064cd31ac09badf79cf9ca5e766787319dccbdc2955c2
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the kirigami core library.
+
+Package: libkirigamidelegates6
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 166
+Depends: libkirigami-data (= 6.13.0-2+kernora1), libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool-demo/main/k/kf6-kirigami/libkirigamidelegates6_6.13.0-2+kernora1_amd64.deb
+Size: 39884
+MD5sum: 26faee6451afc2c8e756040fdf255745
+SHA1: 9551f3cbc4ba828235bbe07abdc80f86bd55a536
+SHA256: 92e0c0002e61cabb19ae4d4dfc77218098c8b1d2ea4ac0f36f75502d239321e7
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the kirigami delegates library.
+
+Package: libkirigamidialogs6
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 198
+Depends: libkirigami-data (= 6.13.0-2+kernora1), libc6 (>= 2.14), libqt6core6t64 (>= 6.8.2), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool-demo/main/k/kf6-kirigami/libkirigamidialogs6_6.13.0-2+kernora1_amd64.deb
+Size: 58316
+MD5sum: 09b40ac5518d88eb5065b29d0bc6d0da
+SHA1: ed3fe11ffb66bc2a7a5ba012d3203ccd333eef42
+SHA256: 4d310986b338527e18f512113ffeae792eb7b847a28a1c8731fe786af01a16bf
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the kirigami dialogs library.
+
+Package: libkirigamilayouts6
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 463
+Depends: libkirigami-data (= 6.13.0-2+kernora1), libc6 (>= 2.14), libkirigamiplatform6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.6.0~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11)
+Filename: pool-demo/main/k/kf6-kirigami/libkirigamilayouts6_6.13.0-2+kernora1_amd64.deb
+Size: 127172
+MD5sum: ce7c2a658245bf9104548b8ca64f791a
+SHA1: 7d342a4525210ac53c1c2e122b278dc4a883378a
+SHA256: a6bb6df1a59648ac8c5e433bcb5a8f5f1720ab41c089bb0f09639fe37ee00d94
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the kirigami layouts library.
+
+Package: libkirigamiplatform6
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 377
+Depends: libkirigami-data (= 6.13.0-2+kernora1), libc6 (>= 2.38), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.6.0~), libqt6gui6 (>= 6.6.0~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 11), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2)
+Filename: pool-demo/main/k/kf6-kirigami/libkirigamiplatform6_6.13.0-2+kernora1_amd64.deb
+Size: 97096
+MD5sum: 4d92f77d0842b6c6be0576ee61a97597
+SHA1: 712ae7021a0491422eae1275d51cb7f1e1bef2bb
+SHA256: 1f1e8b02bd7e173176c33ec6da813266d2da8cea6ab2ac40ffa78cd185803406
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the kirigami platform library.
+
+Package: libkirigamiprimitives6
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 276
+Depends: libkirigami-data (= 6.13.0-2+kernora1), libc6 (>= 2.35), libkirigamiplatform6 (>= 6.0.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.6.0~), libqt6network6 (>= 6.6.0~), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool-demo/main/k/kf6-kirigami/libkirigamiprimitives6_6.13.0-2+kernora1_amd64.deb
+Size: 106536
+MD5sum: 4e1c956a60608d23374faf189bef1f6b
+SHA1: 1caeeefb495c319146e26fe2f008592b46fce91e
+SHA256: 184205615388680cb67a9b448ac203f1981868485bea6b6d2c3f54a1fb6d9235
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the kirigami primitives library.
+
+Package: libkirigamiprivate6
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 73
+Depends: libkirigami-data (= 6.13.0-2+kernora1), libc6 (>= 2.4), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.6.0~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool-demo/main/k/kf6-kirigami/libkirigamiprivate6_6.13.0-2+kernora1_amd64.deb
+Size: 20480
+MD5sum: 89e286e1c9c929e6b746b80d8b802deb
+SHA1: e3e3cc8902502f65d32152c0b0d1e17081a99f6d
+SHA256: c224c17917072179920321af10c6ce693c0d3710a9f39b71c94b10cbf98f8ad5
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the private objects of the kirigami library.
+
+Package: qml6-module-org-kde-kirigami
+Source: kf6-kirigami
+Version: 6.13.0-2+kernora1
+Architecture: amd64
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Installed-Size: 872
+Depends: libkirigami6 (= 6.13.0-2+kernora1), libkirigamidelegates6 (= 6.13.0-2+kernora1), libkirigamiplatform6 (= 6.13.0-2+kernora1), qml6-module-qtqml, qml6-module-qtquick, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-shapes, qml6-module-qtquick-templates, libc6 (>= 2.4), libkirigamidialogs6 (>= 6.3.0), libkirigamilayouts6 (>= 6.3.0), libkirigamiprimitives6 (>= 6.3.0), libkirigamiprivate6 (>= 6.13.0), libqt6core6t64 (>= 6.8.2), libqt6gui6 (>= 6.6.0~), libqt6qml6 (>= 6.6.0), libstdc++6 (>= 5)
+Filename: pool-demo/main/k/kf6-kirigami/qml6-module-org-kde-kirigami_6.13.0-2+kernora1_amd64.deb
+Size: 117640
+MD5sum: 0902af2a61edf1b3e76863684113dd65
+SHA1: e48d9ffe3d85943783c0d3f11ad23dc07355b6fa
+SHA256: d47e574bfaacace600844fa4ef7007233831d4cf84c5da5f0e14525d82a73783
+Section: libs
+Priority: optional
+Multi-Arch: same
+Homepage: https://invent.kde.org/frameworks/kirigami
+Description: set of QtQuick components targeted for mobile use (QML module)
+ Kirigami is a set of QtQuick components at the moment targeted for
+ mobile use (in the future desktop as well) targeting both Plasma
+ Mobile and Android. A set of high level components to make the
+ creation of applications that look and feel great on mobile as well
+ as desktop devices and follow the Kirigami Human Interface
+ Guidelines. The target of these components is anybody that wants to
+ do an application using QtQuick as its main UI, especially if
+ targeting a mobile platform, without adding many dependencies. They
+ work on a variety of platforms, such as Plasma Mobile, Desktop Linux,
+ Android and Windows.
+ .
+ This package contains the QML module.
+

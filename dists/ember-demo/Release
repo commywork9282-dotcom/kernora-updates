@@ -1,0 +1,19 @@
+Origin: Kernora OS
+Label: Kernora OS Demo
+Suite: ember-demo
+Codename: ember-demo
+Version: 1
+Date: Sat, 26 Dec 2026 01:05:20 +0000
+Architectures: amd64
+Components: main
+Description: Kernora OS demo updates
+MD5Sum:
+ 095a03e1f01c6d16a03cc100652471cb            25407 main/binary-amd64/Packages
+ ab42be1e2d76c41ad428eef81d5dbe90             5526 main/binary-amd64/Packages.gz
+ 6c9bfc9d8bfb397d4a86d35a94505fe3             7189 main/source/Sources
+ 1832cf332c21ed0d8af6066fdc916e38             2475 main/source/Sources.gz
+SHA256:
+ 7982e857937580ad762af1a54dc22a9565727af413e5bceead00ca0200e08da8            25407 main/binary-amd64/Packages
+ f25437d600abd95da7cd8321aa7cdb4e7cc7b7aad994514c48fef3cd51b06735             5526 main/binary-amd64/Packages.gz
+ 0a8ec28070727199ddb35b547940bc40e9dc9b3d09c35c44f0e5fa20b18caa19             7189 main/source/Sources
+ 074ef7424bbc42afb00ad9c3763e5239ab67f8b7bdc08a42b29203c9f1f10b32             2475 main/source/Sources.gz

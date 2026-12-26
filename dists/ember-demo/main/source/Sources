@@ -1,0 +1,113 @@
+Format: 3.0 (native)
+Package: kengine
+Binary: kengine
+Architecture: amd64
+Version: 0.1.6
+Priority: optional
+Section: unknown
+Maintainer: Kernora Developers <developers@kernora.invalid>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), cmake, dbus-daemon <!nocheck>, extra-cmake-modules, kscreenlocker-dev, libcanberra-dev, libdrm-dev, libegl-dev, libegl-mesa0 <!nocheck>, libgbm-dev, libgl1-mesa-dri <!nocheck>, libgles-dev, libinput-dev, libkdecorations3-dev (>= 4:6.3), libkf6colorscheme-dev, libkf6config-dev, libkf6coreaddons-dev, libkf6globalaccel-dev, libkf6i18n-dev, libkf6idletime-dev, libkf6notifications-dev, libkf6service-dev, libkf6windowsystem-dev, libkglobalacceld-dev, liblayershellqtinterface-dev, libpcre2-dev, libpipewire-0.3-dev, libpng-dev, libsystemd-dev, libudev-dev, libwayland-dev, libx11-dev, libxcb-composite0-dev, libxcb-ewmh-dev, libxcb-icccm4-dev, libxcb-randr0-dev, libxcb-render0-dev, libxcb-res0-dev, libxcb-shape0-dev, libxcb-xfixes0-dev, libxcb1-dev, libxkbcommon-dev, ninja-build, pipewire <!nocheck>, pkgconf, plasma-wayland-protocols, python3, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-svg-dev, qt6-wayland <!nocheck>, qt6-wayland-dev, qt6-wayland-private-dev, qt6-wayland-dev-tools, wayland-protocols, xkb-data, xwayland <!nocheck>
+Package-List:
+ kengine deb x11 optional arch=amd64
+Directory: pool-demo/main/k/kengine
+Checksums-Sha1:
+ 48c59f2a7d5bc468450343ba62d0101fda6e6189 1585 kengine_0.1.6.dsc
+ 333338b333274cbd3df162810df692dfdbd2de76 808536 kengine_0.1.6.tar.xz
+Checksums-Sha256:
+ 1264f27f3bf90fc4ee661a324a11fb965b127cb7b31342662adaa204be08485b 1585 kengine_0.1.6.dsc
+ 98882013df5c1444f7bdd2f41b4dd2842462e9be8319fcb8300402fdda1ac6be 808536 kengine_0.1.6.tar.xz
+Files:
+ ac1f03a1488f453379c9ff416d83583a 1585 kengine_0.1.6.dsc
+ 7f014f93c65c44a2dd9fe4827c356bcb 808536 kengine_0.1.6.tar.xz
+
+Format: 3.0 (native)
+Package: kernora-apps
+Binary: kernora-apps
+Architecture: amd64
+Version: 1.1.114
+Priority: optional
+Section: unknown
+Maintainer: Kernora Developers <developers@kernora.invalid>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), cmake, extra-cmake-modules, gettext, libcrypt-dev, libappstreamqt-dev, libflatpak-dev, libkf6archive-dev, libkf6config-dev, libkf6coreaddons-dev, libkf6dbusaddons-dev, libkf6i18n-dev, libkf6jobwidgets-dev, libkf6kio-dev, libkf6notifications-dev, libkf6service-dev, libkf6windowsystem-dev, libkscreen-dev, libplasma-dev, libpackagekitqt6-dev, libqtermwidget-dev, libutf8proc-dev, libwayland-dev, pkgconf, plasma-wayland-protocols, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-svg-dev, qt6-wayland-dev, qt6-wayland-dev-tools
+Package-List:
+ kernora-apps deb kde optional arch=amd64
+Directory: pool-demo/main/k/kernora-apps
+Checksums-Sha1:
+ 4dc0e1ca87f878f9fe2c412fdd1387d5aca62a14 1108 kernora-apps_1.1.114.dsc
+ 949117d7bfafa15ca4b6449ed41a0474abdee251 456116 kernora-apps_1.1.114.tar.xz
+Checksums-Sha256:
+ 07622e7efd923e86a79b7dc70c6aa8d12c80c97d94150791c2301f6a86605ac8 1108 kernora-apps_1.1.114.dsc
+ 05aea1d67d7fdc93bdc129d4ddb053ce6b8c05c6a734344ff2456be4d1c56a68 456116 kernora-apps_1.1.114.tar.xz
+Files:
+ 24bc6518ca5f2d0c0e0f5c144a97ebd8 1108 kernora-apps_1.1.114.dsc
+ f89484ec5e3bf04ed2006f1ef697a4f2 456116 kernora-apps_1.1.114.tar.xz
+
+Format: 3.0 (native)
+Package: kernora-desktop
+Binary: kernora-desktop, kernora-calamares
+Architecture: all
+Version: 1.4.103
+Priority: optional
+Section: unknown
+Maintainer: Kernora Developers <developers@kernora.invalid>
+Standards-Version: 4.7.4
+Build-Depends: debhelper-compat (= 13), fonts-roboto-unhinted, gcc, grub-common, librsvg2-bin, openssl, python3
+Package-List:
+ kernora-calamares deb x11 optional arch=all
+ kernora-desktop deb x11 optional arch=all
+Directory: pool-demo/main/k/kernora-desktop
+Checksums-Sha1:
+ ac85ae7ab6e7aa4375f2187e374915e0aab7c9eb 722 kernora-desktop_1.4.103.dsc
+ 5cf8b12563aff2b0ec791a9dd972156f4098b558 2027236 kernora-desktop_1.4.103.tar.xz
+Checksums-Sha256:
+ 967e3749c31101376c40523c83e0800f8a9a6028bba9c360881a1e6d7e246923 722 kernora-desktop_1.4.103.dsc
+ cc9e8767a8983982117a892aaebce1f2209f85b32d002e23ecd75192391ef996 2027236 kernora-desktop_1.4.103.tar.xz
+Files:
+ 8f0100e47fc6743d96c5dc41ca032ff8 722 kernora-desktop_1.4.103.dsc
+ f85d7ed0ac5c7e0586cd019d5be4a426 2027236 kernora-desktop_1.4.103.tar.xz
+
+Format: 3.0 (quilt)
+Package: kf6-kirigami
+Binary: libkirigami-data, libkirigami-dev, libkirigami-doc, libkirigami6, libkirigamidelegates6, libkirigamidialogs6, libkirigamilayouts6, libkirigamiplatform6, libkirigamiprimitives6, libkirigamiprivate6, qml6-module-org-kde-kirigami
+Architecture: any all
+Version: 6.13.0-2+kernora1
+Priority: optional
+Section: unknown
+Maintainer: Debian Qt/KDE Maintainers <debian-qt-kde@lists.debian.org>
+Uploaders: Aurélien COUDERC <coucouf@debian.org>, Patrick Franz <deltaone@debian.org>
+Homepage: https://invent.kde.org/frameworks/kirigami
+Standards-Version: 4.7.2
+Vcs-Browser: https://salsa.debian.org/qt-kde-team/kde/kf6-kirigami
+Vcs-Git: https://salsa.debian.org/qt-kde-team/kde/kf6-kirigami.git
+Build-Depends: debhelper-compat (= 13), dh-sequence-kf6, dh-sequence-pkgkde-symbolshelper, dh-sequence-qmldeps, cmake (>= 3.16~), doxygen, extra-cmake-modules (>= 6.13.0~), libxkbcommon-dev, pkgconf, qt6-base-dev (>= 6.6.0~), qt6-base-private-dev (>= 6.6.0~), qt6-declarative-dev (>= 6.6.0~), qt6-declarative-private-dev (>= 6.5.0+dfsg~), qt6-shadertools-dev (>= 6.6.0~), qt6-svg-dev (>= 6.6.0~), qt6-tools-dev (>= 6.5.0~)
+Package-List:
+ libkirigami-data deb libs optional arch=all
+ libkirigami-dev deb libdevel optional arch=any
+ libkirigami-doc deb doc optional arch=all
+ libkirigami6 deb libs optional arch=any
+ libkirigamidelegates6 deb libs optional arch=any
+ libkirigamidialogs6 deb libs optional arch=any
+ libkirigamilayouts6 deb libs optional arch=any
+ libkirigamiplatform6 deb libs optional arch=any
+ libkirigamiprimitives6 deb libs optional arch=any
+ libkirigamiprivate6 deb libs optional arch=any
+ qml6-module-org-kde-kirigami deb libs optional arch=any
+Directory: pool-demo/main/k/kf6-kirigami
+Checksums-Sha1:
+ b6a2bf337cc504b937760a4069b7d09a366f91b0 2517 kf6-kirigami_6.13.0-2+kernora1.dsc
+ 3e83a60ed48b3c10851b11b428d2bdf05f7de814 564200 kf6-kirigami_6.13.0.orig.tar.xz
+ a656573125fe0b1c70507a52cf44251518dee1f0 228 kf6-kirigami_6.13.0.orig.tar.xz.asc
+ 9f58c043a3df299ae10d97d102ea4e8178fefa44 29380 kf6-kirigami_6.13.0-2+kernora1.debian.tar.xz
+Checksums-Sha256:
+ d58099acb24d44f78c879e256d813fcdd3d3bb44b1dec09df0cae265347486d4 2517 kf6-kirigami_6.13.0-2+kernora1.dsc
+ dd5aa1b5b8fbc4eb731227851af7ca9caa1dcaac0dc99421dbd3d0d58d988329 564200 kf6-kirigami_6.13.0.orig.tar.xz
+ e7ff3fe49f37d7ebde5a3c657f95ddf01d6e47632fb3c5de456fc1182093c2f8 228 kf6-kirigami_6.13.0.orig.tar.xz.asc
+ ca004e15f40adc9e5be72da9b364eb1eaa41d55b99653c98ca3d4951b7edeef1 29380 kf6-kirigami_6.13.0-2+kernora1.debian.tar.xz
+Files:
+ 4622edc8169081be8b5a9b9dc831f347 2517 kf6-kirigami_6.13.0-2+kernora1.dsc
+ 9659239b81fd0266fbec52eddeaa6029 564200 kf6-kirigami_6.13.0.orig.tar.xz
+ fff3783a3a950e959df07f5f1db1aa26 228 kf6-kirigami_6.13.0.orig.tar.xz.asc
+ fd6703a7f64ff275bac1d70c8683c106 29380 kf6-kirigami_6.13.0-2+kernora1.debian.tar.xz
+

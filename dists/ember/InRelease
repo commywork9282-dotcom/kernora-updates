@@ -1,0 +1,29 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: Kernora OS
+Label: Kernora OS
+Suite: ember
+Codename: ember
+Version: 1
+Date: Tue, 22 Dec 2026 02:13:20 +0000
+Architectures: amd64
+Components: main
+Description: Kernora OS package archive
+MD5Sum:
+ 843c8eca77f9ecb8cfa3b48710ecb2d4            22586 main/binary-amd64/Packages
+ 3006c7cd8342b8a97403e90ec69e839c             7932 main/binary-amd64/Packages.gz
+ c4353e348c2c8b58373ce3573babeda0            17617 main/source/Sources
+ e307bdd7d472b16fe85542a39a903012             5463 main/source/Sources.gz
+SHA256:
+ f1b3e6d3c0201f9d4b744e3f32d64771d575ce0eba3e08a86de095dc28f052dd            22586 main/binary-amd64/Packages
+ ea45d917448423a1e645480e7d155a27fdc8354b482a75f7f5cd5fd459576baf             7932 main/binary-amd64/Packages.gz
+ 8fe353892880ac72140e87272a313310d789d3799e14a9d4781c3225d16e6a9a            17617 main/source/Sources
+ 69434c7af76e4dded2ec66f75538e6b8e42edbade7d19068fee9e15e61e515de             5463 main/source/Sources.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYIAB0WIQR27vvbDTcN8QYXRcOK1Rrm+g7wHAUCayncwAAKCRCK1Rrm+g7w
+HDybAP90qJHBB1Lo+wVwx7ohpaeQp5C270W2kywWbwgKAfpCJAD/S813vYA/WLWu
+3Azkr88wn9lpoz7h1Ga1VvwR8J3W0Qg=
+=rvpC
+-----END PGP SIGNATURE-----
